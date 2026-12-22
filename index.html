@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kstory.art</title>
+<link href="https://fonts.googleapis.com/css2?family=Gulzar&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#d9959a;--glow:#f2c9c8;--btn:#c9777f;--btn2:#a85d68;--line:#f7dcda;--text:#fff8f6;--gold:#fff0ec}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;font-family:"Playfair Display",Georgia,serif;color:var(--text);
+ background:radial-gradient(circle at 75% 8%,var(--glow),transparent 55%),var(--bg);
+ display:flex;justify-content:center;padding:48px 24px}
+main{width:100%;max-width:420px;text-align:center}
+.logo{width:136px;height:136px;margin:0 auto 24px;border-radius:50%;display:grid;place-items:center;
+ background:var(--btn);border:2px solid var(--text);outline:6px solid var(--btn);font-size:36px;font-family:"Great Vibes",cursive;color:#ffd35c;text-shadow:1px 0 currentColor,0 2px 3px #4a151e;box-shadow:0 10px 28px #7a2e3a55}
+h1{font-style:italic;font-size:44px;font-weight:700;color:#ffd35c;text-shadow:0 2px 2px #5c1f29,0 4px 14px #5c1f29aa;margin-bottom:8px}
+p{color:#ffc1dc;text-shadow:0 2px 3px #6b1f38,0 0 12px #6b1f3899;font-family:Gulzar,Vazirmatn,serif;direction:rtl;font-size:30px;line-height:2.4;margin-bottom:28px}
+nav{display:grid;gap:18px;padding:18px;border-radius:30px;background:#ffffff26;border:1px solid #ffffff80}
+a{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;border-radius:18px;font-size:18px;font-weight:500;
+ color:var(--text);text-decoration:none;border:1px solid var(--line);
+ background:linear-gradient(100deg,var(--btn2),var(--btn) 65%);box-shadow:0 8px 18px #7a2e3a40}
+a:active{transform:scale(.98)}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+svg{width:28px;height:28px;fill:none;stroke:var(--gold);stroke-width:1.7;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<main>
+  <div class="logo" id="logo"></div>
+  <h1 id="name"></h1>
+  <p id="bio"></p>
+  <nav>
+    <a id="ig"><span>Instagram</span><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg></a>
+    <a id="ads"><span>ADS Telegram</span><svg viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 4 3zM9 13l8-6-6 8"/></svg></a>
+    <a id="channel"><span>Channel Telegram</span><svg viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 4 3zM9 13l8-6-6 8"/></svg></a>
+  </nav>
+</main>
+<script>
+// Edit names and IDs here
+const NAME = "kstory.art";
+const BIO = "روایتگر دیجیتال ✨";
+const INSTAGRAM = "kstory.art";
+const TELEGRAM_ADS = "kimiashfe";
+const TELEGRAM_CHANNEL = "kstoryir";
+
+document.getElementById("name").textContent = NAME;
+document.getElementById("logo").textContent = NAME;
+document.getElementById("bio").textContent = BIO;
+document.getElementById("ig").href = "https://instagram.com/" + INSTAGRAM;
+document.getElementById("ads").href = "https://t.me/" + TELEGRAM_ADS;
+document.getElementById("channel").href = "https://t.me/" + TELEGRAM_CHANNEL;
+</script>
+</body>
+</html>
